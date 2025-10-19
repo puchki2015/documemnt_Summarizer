@@ -1,0 +1,6 @@
+streamlit 
+langgraph 
+openai 
+PyPDF2 
+python-docx 
+langchain-core
